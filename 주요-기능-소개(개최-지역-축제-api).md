@@ -41,6 +41,7 @@ public class FestivalListController {
 
 </div>
 </details>
+
 <details>
 <summary>UserService</summary>
 <div markdown="1">       
@@ -78,7 +79,7 @@ public class FestivalViewController {
 ```
 
 </div>
-
+</details>
 
 ### 💻 code_ Service
 <details>
