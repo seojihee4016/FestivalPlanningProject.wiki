@@ -43,7 +43,7 @@ public class FestivalListController {
 </details>
 
 <details>
-<summary>UserService</summary>
+<summary>FestivalViewController </summary>
 <div markdown="1">       
 
 ``` 
