@@ -124,7 +124,7 @@ public class FestivalListServiceImpl implements FestivalListService{
 
 
 <details>
-<summary>user_mapper_xml</summary>
+<summary>FestivalDataSaveService </summary>
 <div markdown="1">       
 
 ``` 
@@ -136,6 +136,48 @@ public interface FestivalDataSaveService {
 </div>
 </details>
 
+
+<details>
+<summary>FestivalViewService</summary>
+<div markdown="1">       
+
+``` 
+public interface FestivalViewService {
+	public FestivalDataDto loadDetailInfo(String code);
+}
+
+```
+
+</div>
+</details>
+
+
+
+<details>
+<summary>FestivalViewServiceImpl</summary>
+<div markdown="1">       
+
+``` 
+@Service
+public class FestivalViewServiceImpl implements FestivalViewService{
+	
+	@Autowired
+	FestivalViewDao festivalViewDao;
+	
+	@Override
+	public FestivalDataDto loadDetailInfo(String code) {
+		
+		FestivalDataDto detailInfo = festivalViewDao.selectFestivalDetailInfo(code);
+		
+		return detailInfo;
+	}
+
+}
+
+```
+
+</div>
+</details>
 
 ### 💻 code_ Mapper
 <details>
