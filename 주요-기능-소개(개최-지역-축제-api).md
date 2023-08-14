@@ -136,6 +136,27 @@ public interface FestivalDataSaveService {
 </div>
 </details>
 
+<details>
+<summary>FestivalDataSaveServiceImpl</summary>
+<div markdown="1">       
+
+``` 
+@Service
+public class FestivalDataSaveServiceImpl implements FestivalDataSaveService {
+	
+	@Override
+	public void fastivalDataSave() throws IOException {
+	
+		   
+	    }
+
+}
+
+
+```
+
+</div>
+</details>
 
 <details>
 <summary>FestivalViewService</summary>
